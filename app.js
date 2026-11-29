@@ -19,6 +19,8 @@ const translations = {
     navFeatures: "Recursos",
     navAbout: "Sobre",
     navDownload: "Download",
+    pageTitle: "Aprint — Captura de tela grátis para Windows",
+    pageDescription: "Capture e anote telas, oculte informações e reúna imagens em documentos com o Aprint, um aplicativo gratuito e de código aberto para Windows.",
     heroTitle: "Aprint — capture, anote e oculte informações",
     heroLead: "Aplicativo de captura de tela de código aberto: capture telas, proteja informações com máscaras e reúna imagens em documentos.",
     heroCta: "Baixar na Microsoft Store",
@@ -83,6 +85,8 @@ const translations = {
     navFeatures: "Features",
     navAbout: "About",
     navDownload: "Download",
+    pageTitle: "Aprint — Free Screenshot Tool for Windows",
+    pageDescription: "Capture and annotate screenshots, mask sensitive information, and save images to documents with Aprint, a free open-source Windows app.",
     heroTitle: "Aprint — capture, annotate, and hide information",
     heroLead: "An open-source Windows app to capture screens, mask information, and collect images in documents.",
     heroCta: "Download from Microsoft Store",
@@ -147,6 +151,8 @@ const translations = {
     navFeatures: "Funciones",
     navAbout: "Acerca de",
     navDownload: "Descargar",
+    pageTitle: "Aprint — Capturas de pantalla gratis para Windows",
+    pageDescription: "Captura y anota pantallas, oculta información y reúne imágenes en documentos con Aprint, una aplicación gratuita y de código abierto para Windows.",
     heroTitle: "Aprint — captura, anota y oculta información",
     heroLead: "Una aplicación de código abierto para Windows: captura pantallas, protege información con máscaras y reúne imágenes en documentos.",
     heroCta: "Descargar desde Microsoft Store",
@@ -235,10 +241,10 @@ function setLanguage(language) {
     if (value !== undefined) element.setAttribute("aria-label", value);
   });
 
-  document.title = strings.heroTitle;
-  document.querySelector('meta[name="description"]').content = strings.heroLead;
-  document.querySelector('meta[property="og:title"]').content = strings.heroTitle;
-  document.querySelector('meta[property="og:description"]').content = strings.heroLead;
+  document.title = strings.pageTitle;
+  document.querySelector('meta[name="description"]').content = strings.pageDescription;
+  document.querySelector('meta[property="og:title"]').content = strings.pageTitle;
+  document.querySelector('meta[property="og:description"]').content = strings.pageDescription;
   languageSelect.value = selected;
 
   if (releaseDate.dataset.date) updateReleaseDate(releaseDate.dataset.date, selected);

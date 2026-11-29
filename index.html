@@ -4,12 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Open-source Windows app to capture screens, mask information, and collect images in documents.">
+  <meta name="description" content="Capture and annotate screenshots, mask sensitive information, and save images to documents with Aprint, a free open-source Windows app.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Aprint — capture, annotate, and hide information">
-  <meta property="og:description" content="Open-source Windows app to capture screens, mask information, and collect images in documents.">
-  <meta property="og:image" content="assets/capture-annotations.png">
-  <title>Aprint — capture, annotate, and hide information</title>
+  <meta property="og:site_name" content="Aprint">
+  <meta property="og:url" content="https://aprint.site/">
+  <meta property="og:title" content="Aprint — Free Screenshot Tool for Windows">
+  <meta property="og:description" content="Capture and annotate screenshots, mask sensitive information, and save images to documents with Aprint, a free open-source Windows app.">
+  <meta property="og:image" content="https://aprint.site/assets/capture-annotations.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Aprint — Free Screenshot Tool for Windows</title>
   <link rel="canonical" href="https://aprint.site/">
   <link rel="icon" type="image/png" href="assets/AppIcon.png">
   <link rel="stylesheet" href="styles.css">
@@ -18,6 +21,8 @@
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
       "name": "Aprint",
+      "url": "https://aprint.site/",
+      "image": "https://aprint.site/assets/AppIcon.png",
       "operatingSystem": "Windows",
       "applicationCategory": "UtilitiesApplication",
       "offers": {
@@ -75,7 +80,7 @@
           <a class="button button-primary" href="https://apps.microsoft.com/store/detail/9NCPWS78QHD0?cid=DevShareMCLPCS" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M0 0h7.5v7.5H0zM8.5 0H16v7.5H8.5zM0 8.5h7.5V16H0zM8.5 8.5H16V16H8.5z"/></svg><span data-i18n="heroCta">Download from Microsoft Store</span></a>
         </div>
         <figure class="hero-preview">
-          <img src="assets/capture-annotations.png" alt="" data-i18n-alt="heroAlt">
+          <img src="assets/capture-annotations.png" alt="Screenshot showing a selected region and the Aprint toolbar." data-i18n-alt="heroAlt">
         </figure>
       </div>
     </section>
@@ -98,15 +103,15 @@
             </div>
             <div class="feature-gallery">
               <figure class="gallery-wide">
-                <img src="assets/capture-snipping-tool.png" loading="lazy" alt="" data-i18n-alt="regionCaptureAlt">
+                <img src="assets/capture-snipping-tool.png" loading="lazy" alt="A screen region selected with the Aprint capture toolbar." data-i18n-alt="regionCaptureAlt">
                 <figcaption data-i18n="regionCaptureCaption">Select a region and use the available tools while capturing.</figcaption>
               </figure>
               <figure>
-                <img src="assets/capture-monitor-selection.png" loading="lazy" alt="" data-i18n-alt="monitorCaptureAlt">
+                <img src="assets/capture-monitor-selection.png" loading="lazy" alt="Toolbar for switching between screens and monitors." data-i18n-alt="monitorCaptureAlt">
                 <figcaption data-i18n="monitorCaptureCaption">Choose a screen from the monitor selection bar.</figcaption>
               </figure>
               <figure>
-                <img src="assets/settings-capture.png" loading="lazy" alt="" data-i18n-alt="captureSettingsAlt">
+                <img src="assets/settings-capture.png" loading="lazy" alt="Capture mode, after-capture action, and image format settings." data-i18n-alt="captureSettingsAlt">
                 <figcaption data-i18n="captureSettingsCaption">Set the capture mode, action, destination, and image format.</figcaption>
               </figure>
             </div>
@@ -118,11 +123,11 @@
             </div>
             <div class="feature-gallery">
               <figure>
-                <img src="assets/capture-annotations.png" loading="lazy" alt="" data-i18n-alt="annotationToolsAlt">
+                <img src="assets/capture-annotations.png" loading="lazy" alt="Selected capture with drawings, arrows, shapes, markers, and output actions." data-i18n-alt="annotationToolsAlt">
                 <figcaption data-i18n="annotationToolsCaption">Annotation tools and available actions for the selected capture.</figcaption>
               </figure>
               <figure>
-                <img src="assets/settings-editor.png" loading="lazy" alt="" data-i18n-alt="editorSettingsAlt">
+                <img src="assets/settings-editor.png" loading="lazy" alt="Editor options for opening, saving, and selecting the initial tool." data-i18n-alt="editorSettingsAlt">
                 <figcaption data-i18n="editorSettingsCaption">Options for opening the editor, its initial tool, and saving.</figcaption>
               </figure>
             </div>
@@ -134,15 +139,15 @@
             </div>
             <div class="feature-gallery">
               <figure>
-                <img src="assets/mask-automatic-menu.png" loading="lazy" alt="" data-i18n-alt="maskMenuAlt">
+                <img src="assets/mask-automatic-menu.png" loading="lazy" alt="Mask menu with pixelate, cover, and automatic masking options." data-i18n-alt="maskMenuAlt">
                 <figcaption data-i18n="maskMenuCaption">Choose a solid or pixelated mask and adjust its options.</figcaption>
               </figure>
               <figure>
-                <img src="assets/mask-pixelation-review.png" loading="lazy" alt="" data-i18n-alt="maskReviewAlt">
+                <img src="assets/mask-pixelation-review.png" loading="lazy" alt="Image preview with pixelated regions and controls to confirm or cancel masks." data-i18n-alt="maskReviewAlt">
                 <figcaption data-i18n="maskReviewCaption">Review masked regions before confirming.</figcaption>
               </figure>
               <figure class="gallery-wide">
-                <img src="assets/mask-ocr-suggestions.png" loading="lazy" alt="" data-i18n-alt="maskOcrAlt">
+                <img src="assets/mask-ocr-suggestions.png" loading="lazy" alt="Automatically detected text regions outlined in the image, with options to apply or cancel masks." data-i18n-alt="maskOcrAlt">
                 <figcaption data-i18n="maskOcrCaption">Review the detected text regions, then apply or cancel the masks.</figcaption>
               </figure>
             </div>
@@ -154,11 +159,11 @@
             </div>
             <div class="feature-gallery">
               <figure>
-                <img src="assets/settings-session.png" loading="lazy" alt="" data-i18n-alt="sessionSettingsAlt">
+                <img src="assets/settings-session.png" loading="lazy" alt="Document session settings for the template, output folder, and save behavior." data-i18n-alt="sessionSettingsAlt">
                 <figcaption data-i18n="sessionSettingsCaption">Set the document template, output folder, and session behavior.</figcaption>
               </figure>
               <figure class="gallery-wide">
-                <img src="assets/session-send-to-document.png" loading="lazy" alt="" data-i18n-alt="sessionSendAlt">
+                <img src="assets/session-send-to-document.png" loading="lazy" alt="Capture in progress with the text tool selected and the command to send the image to the document." data-i18n-alt="sessionSendAlt">
                 <figcaption data-i18n="sessionSendCaption">Use “Send to document” to add the capture to the active session.</figcaption>
               </figure>
             </div>
@@ -170,11 +175,11 @@
             </div>
             <div class="feature-gallery">
               <figure>
-                <img src="assets/settings-general.png" loading="lazy" alt="" data-i18n-alt="generalSettingsAlt">
+                <img src="assets/settings-general.png" loading="lazy" alt="General settings for startup, notifications, language, and behavior." data-i18n-alt="generalSettingsAlt">
                 <figcaption data-i18n="generalSettingsCaption">Language, startup, and notifications.</figcaption>
               </figure>
               <figure>
-                <img src="assets/settings-hotkeys.png" loading="lazy" alt="" data-i18n-alt="hotkeySettingsAlt">
+                <img src="assets/settings-hotkeys.png" loading="lazy" alt="Capture shortcut settings and document session start and end shortcuts." data-i18n-alt="hotkeySettingsAlt">
                 <figcaption data-i18n="hotkeySettingsCaption">Shortcuts for capture and document sessions.</figcaption>
               </figure>
             </div>
