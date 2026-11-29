@@ -57,7 +57,7 @@
         <div class="hero-copy">
           <h1 data-i18n="heroTitle">Aprint — capture, annotate, and hide information</h1>
           <p data-i18n="heroLead">An open-source Windows app to capture screens, mask information, and collect images in documents.</p>
-          <a class="button button-primary" href="#download"><span data-i18n="heroCta">Download for Windows</span><span aria-hidden="true">↓</span></a>
+          <a class="button button-primary" href="https://apps.microsoft.com/store/detail/9NCPWS78QHD0?cid=DevShareMCLPCS" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M0 0h7.5v7.5H0zM8.5 0H16v7.5H8.5zM0 8.5h7.5V16H0zM8.5 8.5H16V16H8.5z"/></svg><span data-i18n="heroCta">Download from Microsoft Store</span></a>
         </div>
         <figure class="hero-preview">
           <img src="assets/capture-annotations.png" alt="" data-i18n-alt="heroAlt">
@@ -189,10 +189,14 @@
               <p><span data-i18n="latestRelease">Latest version</span> <strong id="release-version">v1.2.0</strong><span id="release-date"></span></p>
             </div>
           </div>
-          <a class="button button-primary" id="download-button" href="https://github.com/adrianoramos/aprint/releases/download/v1.2.0/Aprint-1.2.0-setup.exe">
-            <span data-i18n="downloadInstaller">Download installer</span>
-            <span aria-hidden="true">↓</span>
-          </a>
+          <div class="download-actions">
+            <a class="button button-primary" href="https://apps.microsoft.com/store/detail/9NCPWS78QHD0?cid=DevShareMCLPCS" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M0 0h7.5v7.5H0zM8.5 0H16v7.5H8.5zM0 8.5h7.5V16H0zM8.5 8.5H16V16H8.5z"/></svg>
+              <span data-i18n="heroCta">Download from Microsoft Store</span>
+            </a>
+            <a class="installer-link" id="download-button" href="https://github.com/adrianoramos/aprint/releases/download/v1.2.0/Aprint-1.2.0-setup.exe" data-i18n="downloadInstaller">Download installer</a>
+            <p class="installer-hash">SHA-256: <code id="installer-hash-value" hidden></code><span id="installer-hash-unavailable" data-i18n="hashUnavailable">Unavailable</span></p>
+          </div>
         </div>
         <div class="download-notes">
           <span data-i18n="requirements">Requires Windows 10 version 1809 or later and the .NET 10 Desktop Runtime.</span>

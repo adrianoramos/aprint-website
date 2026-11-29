@@ -21,7 +21,7 @@ const translations = {
     navDownload: "Download",
     heroTitle: "Aprint — capture, anote e oculte informações",
     heroLead: "Aplicativo de captura de tela de código aberto: capture telas, proteja informações com máscaras e reúna imagens em documentos.",
-    heroCta: "Baixar para Windows",
+    heroCta: "Baixar na Microsoft Store",
     heroAlt: "Captura de tela mostrando a seleção de uma região e a barra de ferramentas do Aprint.",
     introTitle: "Captura e edição de imagens",
     introBody: "Selecione uma área, um monitor ou todas as telas; marque os detalhes importantes e escolha se quer copiar, salvar ou continuar editando.",
@@ -67,6 +67,7 @@ const translations = {
     windowsDownload: "Aprint para Windows",
     latestRelease: "Versão mais recente",
     downloadInstaller: "Baixar instalador",
+    hashUnavailable: "Indisponível",
     requirements: "Requer Windows 10 versão 1809 ou posterior e .NET 10 Desktop Runtime.",
     runtimeLink: "Baixar runtime ↗",
     allReleases: "Todas as versões",
@@ -84,7 +85,7 @@ const translations = {
     navDownload: "Download",
     heroTitle: "Aprint — capture, annotate, and hide information",
     heroLead: "An open-source Windows app to capture screens, mask information, and collect images in documents.",
-    heroCta: "Download for Windows",
+    heroCta: "Download from Microsoft Store",
     heroAlt: "Screenshot showing a selected region and the Aprint toolbar.",
     introTitle: "Screenshot capture and editing",
     introBody: "Select a region, a monitor, or all screens; mark important details and choose whether to copy, save, or continue editing.",
@@ -130,6 +131,7 @@ const translations = {
     windowsDownload: "Aprint for Windows",
     latestRelease: "Latest version",
     downloadInstaller: "Download installer",
+    hashUnavailable: "Unavailable",
     requirements: "Requires Windows 10 version 1809 or later and the .NET 10 Desktop Runtime.",
     runtimeLink: "Download runtime ↗",
     allReleases: "All releases",
@@ -147,7 +149,7 @@ const translations = {
     navDownload: "Descargar",
     heroTitle: "Aprint — captura, anota y oculta información",
     heroLead: "Una aplicación de código abierto para Windows: captura pantallas, protege información con máscaras y reúne imágenes en documentos.",
-    heroCta: "Descargar para Windows",
+    heroCta: "Descargar desde Microsoft Store",
     heroAlt: "Captura de pantalla con una región seleccionada y la barra de herramientas de Aprint.",
     introTitle: "Captura y edición de imágenes",
     introBody: "Selecciona una región, un monitor o todas las pantallas; marca los detalles importantes y elige si quieres copiar, guardar o seguir editando.",
@@ -193,6 +195,7 @@ const translations = {
     windowsDownload: "Aprint para Windows",
     latestRelease: "Última versión",
     downloadInstaller: "Descargar instalador",
+    hashUnavailable: "No disponible",
     requirements: "Requiere Windows 10 versión 1809 o posterior y .NET 10 Desktop Runtime.",
     runtimeLink: "Descargar runtime ↗",
     allReleases: "Todas las versiones",
@@ -253,8 +256,14 @@ function displayRelease(release) {
   const version = release.tag_name || FALLBACK_RELEASE.tag_name;
   const installer = release.assets?.find((asset) => /\.exe$/i.test(asset.name));
   const fallbackInstaller = FALLBACK_RELEASE.assets[0];
+  const downloadAsset = installer?.browser_download_url ? installer : fallbackInstaller;
+  const digest = /^sha256:([a-f0-9]{64})$/i.exec(downloadAsset.digest || "");
+  const hashValue = document.querySelector("#installer-hash-value");
   document.querySelector("#release-version").textContent = version;
-  document.querySelector("#download-button").href = installer?.browser_download_url || fallbackInstaller.browser_download_url;
+  document.querySelector("#download-button").href = downloadAsset.browser_download_url;
+  hashValue.textContent = digest ? digest[1] : "";
+  hashValue.hidden = !digest;
+  document.querySelector("#installer-hash-unavailable").hidden = !!digest;
   document.querySelector("#release-link").href = release.html_url || RELEASES_PAGE;
 
   if (release.published_at) {
