@@ -202,6 +202,40 @@ const policyTranslations = {
     back: "← Retour au site Aprint",
     license: "Licence GPL-3.0",
     footerPrivacy: "Politique de confidentialité"
+  },
+  "zh-CN": {
+    skip: "跳转到正文",
+    brandHome: "Aprint — 首页",
+    languageLabel: "语言",
+    description: "Aprint 应用和 aprint.site 网站的隐私政策。",
+    pageTitle: "隐私政策 — Aprint",
+    title: "隐私政策",
+    updated: "最后更新：2026年11月24日",
+    aboutTitle: "关于本政策",
+    aboutBody: "本政策说明 Windows 版 Aprint 应用和 aprint.site 网站如何处理信息。该应用用于截图和编辑图像；网站用于介绍项目并提供下载链接。",
+    appTitle: "Aprint 应用",
+    appBody1: "屏幕截图、标注、遮罩、文档生成以及使用 Windows OCR 进行的文本识别均在您的计算机本地处理。Aprint 不会将截取的图像或识别出的文本发送到外部服务。",
+    appBody2: "根据您选择的操作和设置，您可以将图像复制到剪贴板、保存到文件夹或添加到文档中。文件保留在您选择的位置。会话中断后，配置的目标位置旁可能会留下临时的 .docx 工作文件；如果您不打算继续会话，可以将其删除。应用首选项仅在本地使用。",
+    appBody3: "自动遮挡仅会建议文本区域，可能无法识别所有敏感信息。分享图像前，请检查建议并添加其他遮罩。临时显示原始图像也可能使其内容出现在屏幕上。",
+    siteTitle: "aprint.site 网站",
+    siteBody1: "主页使用浏览器的本地存储来记住所选语言。此首选项保存在您的浏览器中，可在网站数据设置中删除。",
+    siteBody2: "主页包含 Google Tag Manager 和 Microsoft Clarity 脚本。Tag Manager 管理标签的加载；Clarity 可能会收集网站使用信息，例如访问的页面、交互，以及浏览器或设备的技术数据。这些服务提供商可能根据其设置和政策使用 Cookie 或类似技术。这些服务收集的数据不包括 Aprint 应用处理的图像或文本。",
+    siteBody3: "主页还会查询 GitHub 公共 API，以显示最新版本信息。访问该页面时，浏览器会向 GitHub 发送请求。下载和源代码链接会指向 GitHub 服务，相关数据由其依据各自政策处理。",
+    thirdPartyTitle: "第三方服务",
+    thirdPartyBody: "外部服务的数据处理受相应服务提供商政策约束。请参阅：",
+    googlePrivacy: "Google 隐私政策",
+    microsoftPrivacy: "Microsoft 隐私声明",
+    githubPrivacy: "GitHub 隐私声明",
+    thirdPartyBody2: "您可以在浏览器设置中管理或删除 Cookie 和本地数据。阻止第三方脚本也可能限制网站的部分功能或统计信息。",
+    changesTitle: "变更与联系",
+    changesBody: "当应用、网站或所用服务发生变化时，本政策可能会更新。页面顶部的日期表示最近一次修订时间。",
+    contactBody: "如有隐私问题，请通过",
+    contactLink: "GitHub 上的 Aprint 仓库",
+    contactSeparator: "联系项目维护者。",
+    contactNote: "请勿在公开请求或评论中发布个人信息。",
+    back: "← 返回 Aprint 网站",
+    license: "GPL-3.0 许可",
+    footerPrivacy: "隐私政策"
   }
 };
 
@@ -217,6 +251,7 @@ function choosePolicyLanguage() {
   if (browserLanguage === "ja") return "ja";
   if (browserLanguage === "de") return "de";
   if (browserLanguage === "fr") return "fr";
+  if (browserLanguage === "zh") return "zh-CN";
   return "en";
 }
 
