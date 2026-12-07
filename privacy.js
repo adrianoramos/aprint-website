@@ -134,6 +134,40 @@ const policyTranslations = {
     back: "← Aprintウェブサイトに戻る",
     license: "GPL-3.0ライセンス",
     footerPrivacy: "プライバシーポリシー"
+  },
+  de: {
+    skip: "Zum Inhalt springen",
+    brandHome: "Aprint — Startseite",
+    languageLabel: "Sprache",
+    description: "Datenschutzerklärung für die Aprint-Anwendung und aprint.site.",
+    pageTitle: "Datenschutzerklärung — Aprint",
+    title: "Datenschutzerklärung",
+    updated: "Zuletzt aktualisiert: 24. November 2026",
+    aboutTitle: "Über diese Erklärung",
+    aboutBody: "Diese Erklärung beschreibt, wie die Aprint-Anwendung für Windows und die Website aprint.site mit Informationen umgehen. Die Anwendung nimmt Bilder auf und bearbeitet sie; die Website stellt das Projekt vor und bietet Downloadlinks.",
+    appTitle: "Die Aprint-Anwendung",
+    appBody1: "Screenshots, Anmerkungen, Masken, die Dokumenterstellung und Texterkennung mit Windows-OCR werden lokal auf Ihrem Computer verarbeitet. Aprint sendet weder aufgenommene Bilder noch erkannten Text an externe Dienste.",
+    appBody2: "Je nach gewählten Aktionen und Einstellungen können Sie Bilder in die Zwischenablage kopieren, in einem Ordner speichern oder einem Dokument hinzufügen. Dateien bleiben an den von Ihnen gewählten Speicherorten. Bei einer unterbrochenen Sitzung kann neben dem konfigurierten Ziel eine temporäre .docx-Arbeitsdatei zurückbleiben. Sie können diese löschen, wenn Sie die Sitzung nicht fortsetzen möchten. Anwendungseinstellungen werden lokal verwendet.",
+    appBody3: "Die automatische Maskierung schlägt lediglich Textbereiche vor und erkennt möglicherweise nicht alle vertraulichen Informationen. Prüfen Sie die Vorschläge und wenden Sie zusätzliche Masken an, bevor Sie ein Bild weitergeben. Auch das vorübergehende Anzeigen des Originalbilds kann dessen Inhalte auf dem Bildschirm sichtbar machen.",
+    siteTitle: "Die Website aprint.site",
+    siteBody1: "Die Startseite verwendet den lokalen Speicher Ihres Browsers, um die ausgewählte Sprache zu speichern. Diese Einstellung bleibt in Ihrem Browser und kann in den Website-Dateneinstellungen entfernt werden.",
+    siteBody2: "Die Startseite enthält Skripte von Google Tag Manager und Microsoft Clarity. Tag Manager verwaltet das Laden von Tags; Clarity kann Informationen über die Nutzung der Website erfassen, etwa besuchte Seiten, Interaktionen sowie technische Browser- oder Gerätedaten. Diese Anbieter können gemäß ihren Einstellungen und Richtlinien Cookies oder ähnliche Technologien verwenden. Die von diesen Diensten erfassten Daten umfassen keine Bilder oder Texte, die von der Aprint-Anwendung verarbeitet werden.",
+    siteBody3: "Die Startseite fragt außerdem die öffentliche GitHub-API ab, um Informationen zur neuesten Version anzuzeigen. Beim Besuch dieser Seite sendet Ihr Browser eine Anfrage an GitHub. Download- und Quellcode-Links führen zu GitHub-Diensten, die Daten gemäß ihren eigenen Richtlinien verarbeiten.",
+    thirdPartyTitle: "Dienste von Drittanbietern",
+    thirdPartyBody: "Die Datenverarbeitung durch externe Dienste unterliegt den Richtlinien der jeweiligen Anbieter. Weitere Informationen:",
+    googlePrivacy: "Google-Datenschutzerklärung",
+    microsoftPrivacy: "Microsoft-Datenschutzhinweise",
+    githubPrivacy: "GitHub-Datenschutzhinweise",
+    thirdPartyBody2: "Sie können Cookies und lokale Daten in den Browsereinstellungen verwalten oder löschen. Das Blockieren von Drittanbieter-Skripten kann auch einige Website-Funktionen oder Kennzahlen einschränken.",
+    changesTitle: "Änderungen und Kontakt",
+    changesBody: "Diese Erklärung kann aktualisiert werden, wenn sich die Anwendung, die Website oder die verwendeten Dienste ändern. Das Datum oben auf der Seite gibt die letzte Überarbeitung an.",
+    contactBody: "Bei Fragen zum Datenschutz wenden Sie sich über das",
+    contactLink: "Aprint-Repository auf GitHub",
+    contactSeparator: ". ",
+    contactNote: "Veröffentlichen Sie keine personenbezogenen Daten in öffentlichen Anfragen oder Kommentaren.",
+    back: "← Zurück zur Aprint-Website",
+    license: "GPL-3.0-Lizenz",
+    footerPrivacy: "Datenschutzerklärung"
   }
 };
 
@@ -147,6 +181,7 @@ function choosePolicyLanguage() {
   if (browserLanguage === "pt") return "pt-BR";
   if (browserLanguage === "es") return "es";
   if (browserLanguage === "ja") return "ja";
+  if (browserLanguage === "de") return "de";
   return "en";
 }
 
