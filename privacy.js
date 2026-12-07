@@ -168,6 +168,40 @@ const policyTranslations = {
     back: "← Zurück zur Aprint-Website",
     license: "GPL-3.0-Lizenz",
     footerPrivacy: "Datenschutzerklärung"
+  },
+  fr: {
+    skip: "Aller au contenu",
+    brandHome: "Aprint — accueil",
+    languageLabel: "Langue",
+    description: "Politique de confidentialité de l’application Aprint et du site aprint.site.",
+    pageTitle: "Politique de confidentialité — Aprint",
+    title: "Politique de confidentialité",
+    updated: "Dernière mise à jour : 24 novembre 2026",
+    aboutTitle: "À propos de cette politique",
+    aboutBody: "Cette politique explique comment l’application Aprint pour Windows et le site aprint.site traitent les informations. L’application capture et modifie des images ; le site présente le projet et propose des liens de téléchargement.",
+    appTitle: "L’application Aprint",
+    appBody1: "Les captures d’écran, les annotations, les masques, la génération de documents et la reconnaissance de texte avec l’OCR de Windows sont traités localement sur votre ordinateur. Aprint n’envoie ni les images capturées ni le texte reconnu à des services externes.",
+    appBody2: "Selon les actions et les paramètres choisis, vous pouvez copier des images dans le presse-papiers, les enregistrer dans un dossier ou les ajouter à un document. Les fichiers restent aux emplacements que vous choisissez. Une session interrompue peut laisser un fichier de travail .docx temporaire à côté de la destination configurée ; vous pouvez le supprimer si vous ne prévoyez pas de reprendre la session. Les préférences de l’application sont utilisées localement.",
+    appBody3: "Le masquage automatique suggère uniquement des zones de texte et peut ne pas détecter toutes les informations sensibles. Examinez les suggestions et appliquez des masques supplémentaires avant de partager une image. L’affichage temporaire de l’image originale peut également en montrer le contenu à l’écran.",
+    siteTitle: "Le site aprint.site",
+    siteBody1: "La page d’accueil utilise le stockage local de votre navigateur pour mémoriser la langue sélectionnée. Cette préférence reste dans votre navigateur et peut être supprimée dans les paramètres des données du site.",
+    siteBody2: "La page d’accueil inclut les scripts Google Tag Manager et Microsoft Clarity. Tag Manager gère le chargement des balises ; Clarity peut recueillir des informations sur l’utilisation du site, telles que les pages consultées, les interactions et des données techniques sur le navigateur ou l’appareil. Ces fournisseurs peuvent utiliser des cookies ou des technologies similaires conformément à leurs paramètres et politiques. Les données recueillies par ces services ne comprennent pas les images ni le texte traités par l’application Aprint.",
+    siteBody3: "La page d’accueil interroge également l’API publique de GitHub pour afficher des informations sur la dernière version. Lorsque vous consultez cette page, votre navigateur envoie une requête à GitHub. Les liens de téléchargement et de code source mènent aux services GitHub, qui traitent les données selon leurs propres politiques.",
+    thirdPartyTitle: "Services tiers",
+    thirdPartyBody: "Le traitement des données par les services externes est soumis aux politiques de leurs fournisseurs respectifs. Consultez :",
+    googlePrivacy: "Politique de confidentialité de Google",
+    microsoftPrivacy: "Déclaration de confidentialité de Microsoft",
+    githubPrivacy: "Déclaration de confidentialité de GitHub",
+    thirdPartyBody2: "Vous pouvez gérer ou supprimer les cookies et les données locales dans les paramètres de votre navigateur. Le blocage des scripts tiers peut également limiter certaines fonctionnalités ou mesures du site.",
+    changesTitle: "Modifications et contact",
+    changesBody: "Cette politique peut être mise à jour en cas de modification de l’application, du site ou des services utilisés. La date en haut de la page indique la dernière révision.",
+    contactBody: "Pour toute question relative à la confidentialité, contactez le responsable du projet via le",
+    contactLink: "dépôt Aprint sur GitHub",
+    contactSeparator: ". ",
+    contactNote: "Évitez de publier des informations personnelles dans des demandes ou des commentaires publics.",
+    back: "← Retour au site Aprint",
+    license: "Licence GPL-3.0",
+    footerPrivacy: "Politique de confidentialité"
   }
 };
 
@@ -182,6 +216,7 @@ function choosePolicyLanguage() {
   if (browserLanguage === "es") return "es";
   if (browserLanguage === "ja") return "ja";
   if (browserLanguage === "de") return "de";
+  if (browserLanguage === "fr") return "fr";
   return "en";
 }
 
