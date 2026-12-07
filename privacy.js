@@ -27,6 +27,7 @@ const policyTranslations = {
     changesBody: "Esta política pode ser atualizada quando o aplicativo, o site ou os serviços utilizados mudarem. A data no início da página indica a revisão mais recente.",
     contactBody: "Para dúvidas sobre privacidade, entre em contato com a pessoa responsável pelo projeto pelo",
     contactLink: "repositório do Aprint no GitHub",
+    contactSeparator: ". ",
     contactNote: "Evite publicar informações pessoais em solicitações ou comentários públicos.",
     back: "← Voltar ao site do Aprint",
     license: "Licença GPL-3.0",
@@ -60,6 +61,7 @@ const policyTranslations = {
     changesBody: "This policy may be updated when the application, website, or services in use change. The date at the top of the page indicates the latest revision.",
     contactBody: "For privacy questions, contact the project maintainer through the",
     contactLink: "Aprint repository on GitHub",
+    contactSeparator: ". ",
     contactNote: "Avoid posting personal information in public requests or comments.",
     back: "← Back to the Aprint website",
     license: "GPL-3.0 license",
@@ -93,10 +95,45 @@ const policyTranslations = {
     changesBody: "Esta política puede actualizarse cuando cambien la aplicación, el sitio web o los servicios utilizados. La fecha al inicio de la página indica la revisión más reciente.",
     contactBody: "Si tienes preguntas sobre privacidad, contacta con la persona responsable del proyecto a través del",
     contactLink: "repositorio de Aprint en GitHub",
+    contactSeparator: ". ",
     contactNote: "Evita publicar información personal en solicitudes o comentarios públicos.",
     back: "← Volver al sitio de Aprint",
     license: "Licencia GPL-3.0",
     footerPrivacy: "Política de privacidad"
+  },
+  ja: {
+    skip: "コンテンツへスキップ",
+    brandHome: "Aprint — ホーム",
+    languageLabel: "言語",
+    description: "Aprintアプリおよびaprint.siteのプライバシーポリシー。",
+    pageTitle: "プライバシーポリシー — Aprint",
+    title: "プライバシーポリシー",
+    updated: "最終更新日：2026年11月24日",
+    aboutTitle: "このポリシーについて",
+    aboutBody: "このポリシーでは、Windows向けAprintアプリとaprint.siteウェブサイトにおける情報の取り扱いについて説明します。アプリは画像をキャプチャして編集するツールです。ウェブサイトではプロジェクトを紹介し、ダウンロードリンクを提供します。",
+    appTitle: "Aprintアプリ",
+    appBody1: "スクリーンショット、注釈、マスク、ドキュメント生成、Windows OCRによるテキスト認識は、お使いのコンピューター上でローカルに処理されます。Aprintはキャプチャ画像や認識したテキストを外部サービスに送信しません。",
+    appBody2: "選択した操作や設定に応じて、画像をクリップボードにコピーしたり、フォルダーに保存したり、ドキュメントに追加したりできます。ファイルは選択した場所に保存されます。セッションが中断されると、設定した保存先の隣に作業用の一時的な.docxファイルが残る場合があります。セッションを再開しない場合は削除できます。アプリの設定はローカルで使用されます。",
+    appBody3: "自動マスクはテキスト範囲を提案する機能であり、すべての機密情報を検出できるとは限りません。画像を共有する前に候補を確認し、必要に応じてマスクを追加してください。元の画像を一時的に表示すると、その内容が画面に表示される場合もあります。",
+    siteTitle: "aprint.siteウェブサイト",
+    siteBody1: "ホームページでは、選択した言語を記憶するためにブラウザーのローカルストレージを使用します。この設定はブラウザー内に保存され、サイトデータの設定から削除できます。",
+    siteBody2: "ホームページにはGoogle Tag ManagerとMicrosoft Clarityのスクリプトが含まれています。Tag Managerはタグの読み込みを管理します。Clarityは、閲覧ページ、操作、ブラウザーやデバイスの技術情報など、サイトの利用状況を収集する場合があります。これらのプロバイダーは、それぞれの設定やポリシーに従ってCookieなどの技術を使用する場合があります。これらのサービスが収集するデータに、Aprintアプリで処理される画像やテキストは含まれません。",
+    siteBody3: "ホームページは最新バージョン情報を表示するため、GitHubの公開APIにも問い合わせます。そのページにアクセスすると、ブラウザーからGitHubへリクエストが送信されます。ダウンロードリンクとソースコードのリンク先はGitHubのサービスであり、データは各サービスのポリシーに従って取り扱われます。",
+    thirdPartyTitle: "第三者サービス",
+    thirdPartyBody: "外部サービスによるデータの取り扱いは、各プロバイダーのポリシーに従います。以下をご確認ください。",
+    googlePrivacy: "Googleプライバシーポリシー",
+    microsoftPrivacy: "Microsoftプライバシーステートメント",
+    githubPrivacy: "GitHubプライバシーステートメント",
+    thirdPartyBody2: "Cookieやローカルデータは、ブラウザーの設定から管理または削除できます。サードパーティのスクリプトをブロックすると、サイトの一部の機能や指標が制限される場合があります。",
+    changesTitle: "変更とお問い合わせ",
+    changesBody: "アプリ、ウェブサイト、または利用サービスの変更に伴い、このポリシーを更新する場合があります。ページ上部の日付は最新の改訂日を示します。",
+    contactBody: "プライバシーに関するお問い合わせは、",
+    contactLink: "GitHubのAprintリポジトリ",
+    contactSeparator: "。",
+    contactNote: "公開リクエストやコメントに個人情報を投稿しないでください。",
+    back: "← Aprintウェブサイトに戻る",
+    license: "GPL-3.0ライセンス",
+    footerPrivacy: "プライバシーポリシー"
   }
 };
 
@@ -109,6 +146,7 @@ function choosePolicyLanguage() {
   const browserLanguage = navigator.language.toLowerCase().split("-")[0];
   if (browserLanguage === "pt") return "pt-BR";
   if (browserLanguage === "es") return "es";
+  if (browserLanguage === "ja") return "ja";
   return "en";
 }
 
